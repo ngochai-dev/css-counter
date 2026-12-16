@@ -1,0 +1,26 @@
+.box {
+  background-color: #1b1c0d;
+  color: rgb(75, 149, 214);
+  padding-left: 20px;
+  counter-reset: section;
+  border-radius: 20px;
+}
+h2 {
+  counter-increment: section;
+  counter-reset: con;
+}
+h2::before {
+  content: "Phần " counter(section) ": ";
+  color: #b7471b;
+}
+h3 {
+  display: block;
+  counter-increment: con;
+}
+h3::before {
+  content: counter(section) "." counter(con) " ";
+  padding-left: 20px;
+}
+a {
+  color: rgb(75, 149, 214);
+}
